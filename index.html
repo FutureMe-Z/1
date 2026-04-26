@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureMe Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">FutureMe<span>.</span></h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#idea">Idea</a></li>
+        <li><a href="#messages">Messages</a></li>
+        <li><a href="#write">Write</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <div class="hero-text">
+        <p class="tag">A creative space for everyone</p>
+        <h1>Write a message to your future self</h1>
+        <p class="hero-desc">
+            Share dreams, goals, motivation, and advice that your future self will be proud to read.
+        </p>
+        <div class="hero-buttons">
+            <a href="#write" class="btn primary">Start Writing</a>
+            <a href="#messages" class="btn secondary">Read Messages</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Students studying">
+        <div class="floating-box">
+            <h3>Today’s Reminder</h3>
+            <p>You are building your future step by step.</p>
+        </div>
+    </div>
+</header>
+
+<section class="stats">
+    <div>
+        <h2>100+</h2>
+        <p>Student Messages</p>
+    </div>
+    <div>
+        <h2>50+</h2>
+        <p>Dream Goals</p>
+    </div>
+    <div>
+        <h2>24/7</h2>
+        <p>Motivation</p>
+    </div>
+</section>
+
+<main>
+
+<section id="idea" class="split">
+    <div>
+        <p class="tag">About the project</p>
+        <h2>Why FutureMe?</h2>
+        <p>
+            FutureMe Student Hub is a website where students can write messages to their future selves.
+            It helps students express their dreams, stay motivated, and think positively about their future.
+        </p>
+        <p>
+            This website encourages students to believe in themselves, work hard, and remember that every
+            small effort can lead to a bigger achievement.
+        </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Student using laptop">
+</section>
+
+<section id="messages">
+    <p class="tag center">Student voices</p>
+    <h2 class="center">Messages from students</h2>
+    <p class="center desc">Only 9 messages appear first. Click View More to explore more.</p>
+
+    <div class="comments" id="commentsContainer"></div>
+
+    <button id="viewMoreBtn">View More Comments</button>
+</section>
+
+<section id="write" class="write-section">
+    <div>
+        <p class="tag">Your turn</p>
+        <h2>Write your own message</h2>
+        <p>
+            Upload your picture, add your name, mood, and message. Your message will stay saved on your device.
+        </p>
+    </div>
+
+    <form id="messageForm">
+        <input type="file" id="imageInput" accept="image/*" required>
+        <input type="text" id="nameInput" placeholder="Your name" required>
+        <input type="number" id="ageInput" placeholder="Your age" required>
+
+        <select id="moodInput">
+            <option>Motivated 🚀</option>
+            <option>Hopeful 🌈</option>
+            <option>Focused 🎯</option>
+            <option>Dreaming ✨</option>
+            <option>Confident 💪</option>
+            <option>Grateful 🌟</option>
+        </select>
+
+        <textarea id="messageInput" placeholder="Dear future me..." required></textarea>
+        <button type="submit">Post My Message</button>
+    </form>
+
+    <div id="savedMessageBox"></div>
+</section>
+
+</main>
+
+<footer>
+    <h2>FutureMe<span>.</span></h2>
+    <p>Created by zakariae el amrani | 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
